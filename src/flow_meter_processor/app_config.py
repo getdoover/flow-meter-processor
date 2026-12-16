@@ -242,7 +242,7 @@ class FlowMeterProcessorConfig(config.Schema):
     )
 
     subscription = ManySubscriptionConfig(
-        default=["io_state"],
+        default=["io_state:onmessagecreate"],
         advanced=True,
         position=20,
     )
